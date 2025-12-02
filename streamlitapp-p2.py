@@ -195,9 +195,7 @@ def main():
                         
     **Demographics:**
     - Rank the customer sales by Quarter and year, but only select the top 5 customers ?
-                        
-    **Admissions:**
-    - What is the average length of stay?                      
+    - Sum customer sales by Quarter and year
     """)
     st.sidebar.markdown("---")
     st.sidebar.info("""
